@@ -771,3 +771,6 @@ td.todo { font-size: 14.5px; color: var(--ink-2); }
   font: 400 15px/1.4 var(--sans); color: var(--ink);
 }
 .text-input:focus-visible { outline: 2px solid var(--navy-2); outline-offset: 2px; }
+
+/* 표본 요약의 단위 줄은 낱말 중간에서 끊기지 않게 */
+.specimen__unit { white-space: nowrap; }
