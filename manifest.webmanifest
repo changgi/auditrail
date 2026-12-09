@@ -1,0 +1,23 @@
+{
+  "name": "Auditrail — 접속기록 월 점검",
+  "short_name": "Auditrail",
+  "description": "한 달 접속기록에서 확인할 자리를 행 번호와 함께 정리하고 월 점검 조서를 만듭니다.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f2e9",
+  "theme_color": "#22304d",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
