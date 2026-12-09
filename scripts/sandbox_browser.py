@@ -21,6 +21,7 @@ FLAGS = [
     "--disable-gpu",
     "--disable-dev-shm-usage",
     "--font-render-hinting=none",
+    "--no-proxy-server",
 ]
 
 LIB_CANDIDATES = (
